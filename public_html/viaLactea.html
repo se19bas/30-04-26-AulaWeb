@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style> 
+        
+            body{
+                margin: 0;
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: black;
+                overflow: hidden;
+            }
+            .sistema_solar{
+                font-size: 10px;
+                width: 40em;
+                height: 40em;
+                position: relative;
+                
+                border: 1px solid transparent;
+                border-radius: 50%;
+            }
+            .sol{
+                position: absolute;
+                width: 10em;
+                height: 10em;
+                top: 15em;
+                left: 15em;
+                
+                border: 1px solid yellow;
+                border-radius: 50%;
+                box-shadow: 0 0 3em white;
+            }
+            .terra, .lua{
+                position: absolute;
+                border-style: solid;
+                border-color: white transparent transparent transparent;
+                border-width: 0.1em 0.1em 0 0;
+                
+                border-radius: 50%;
+                
+            }
+            .terra{
+                width: 30em;
+                height: 30em;
+                top: 5em;
+                left: 5em;
+                animation: orbita 36.5s linear infinite;
+            }
+            .lua{
+                width: 8em;
+                height: 8em;
+                top: 0;
+                right: 0;
+                animation: orbita 2.7s linear infinite;
+            }
+            .terra::before, .lua::before{
+                content: '';
+                position: absolute;
+                border-radius: 50%;
+            }
+            .terra::before{
+                top: 2.8em;
+                right: 2.8em;
+                width: 3em;
+                height: 3em;
+                background-image: url(img/planeta.png);
+                box-shadow: 0 0 3em white;
+            }
+            .lua::before{
+                top: 0.8em;
+                right: 0.2em;
+                width: 1.2em;
+                height: 1.2em;
+                background-color: silver;
+                box-shadow: 0 0 3em white;
+            }
+            @keyframes orbita{
+                to{
+                    transform: rotate(360deg);
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="sistema_solar">
+            <div class="sol">   </div>
+            <div class="terra">
+                <div class="lua">   </div>
+            </div>
+        </div>
+    </body>
+</html>

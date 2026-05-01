@@ -1,0 +1,47 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/style.scss to edit this template
+*/
+/*
+    Created on : 9 abr 2026, 21:17:08
+    Author     : USER
+*/
+$cor_fundo: lightcoral;
+
+header{
+    background-color: cor_fundo;
+}
+footer{
+    background-color: cor_fundo;
+}
+menu{
+    margin: 0;
+    
+    a{
+        text-decoration: none;
+    }
+}
+
+menu a{
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+menu a:hover{
+    text-decoration: underline;
+}
+
+@mixin importante {
+    font-weight: bold;
+    font-size: 1.2cm;
+    color: red;
+}
+
+.paragrafi{
+    @include importante;
+    margin-left: 10px;
+}
+
+.botao{
+    
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Flex And Grid</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            .flex_container{
+                background-color: #9999ff;
+                display: flex;
+                flex-wrap: wrap;
+                flex-direction: row;
+                /* Alinhamento Horizontal*/
+                justify-content: space-around;
+                /*Alinhamento Vertical*/
+                align-items: center;
+                
+                /*height: 100ph;*/
+            }
+            .flex_container > div {
+                background-color: lightgray;
+                text-align: center;
+                padding: 10px;
+                
+                margin: 10px;
+            }
+            
+            .grid_container{
+                background-color: green;
+                display: grid;
+                gap: 10px;
+                grid-template-columns: 1fr 1fr 1fr/*auto auto auto*/;
+                
+                justify-content: center;
+                align-content: center;
+                
+                padding: 10px;
+           }
+            .grid_container > div{
+                background-color: lightgray;
+                text-align: center;
+                padding: 10px;
+            }
+            .responsiva{
+                background-color: red;
+                padding: 10px;
+                display: grid;
+                gap: 10px;
+            }
+            .responsiva > div{
+                text-align: center;
+                background-color: lightgray;
+            }
+            @media screen and (max-width: 425px){
+                .responsiva{
+                    grid-template-columns: auto;
+                }
+            }
+            @media screen and (min-width: 426px){
+                .responsiva{
+                    grid-template-columns: auto auto auto;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <div class="flex_container">
+                <div>1</div>
+                <div>2</div>
+                <div>3</div>
+                <div>4</div>
+                <div>5</div>
+                <div>6</div>
+                <div>7</div>
+                <div>8</div>
+                <div>9</div>
+            </div>
+            <div class="grid_container">
+                <div>1</div>
+                <div>2</div>
+                <div>3</div>
+                <div>4</div>
+                <div>5</div>
+                <div>6</div>
+                <div>7</div>
+                <div>8</div>
+                <div>9</div>
+                <div>10</div>
+            </div>
+            <div class="responsiva">
+                <div>1</div>
+                <div>2</div>
+                <div>3</div>
+                <div>4</div>
+                <div>5</div>
+                <div>6</div>
+            </div>
+        </main>
+    </body>
+</html>

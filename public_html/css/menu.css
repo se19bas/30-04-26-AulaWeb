@@ -1,0 +1,68 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 26 mar 2026, 20:43:23
+    Author     : USER
+*/
+
+@media screen and (max-width: 425px) {
+    #menu-pequeno{
+        display: block;
+    }
+    #menu-principal{
+        display: none;
+    }
+}
+
+@media screen and (min-width: 426px) {
+    #menu-pequeno{
+        display: none;
+    }
+    #menu-principal{
+        display: block;
+    }
+}
+
+
+
+nav {
+    background-color: lightgreen;
+}
+
+menu {
+    margin: 0px;
+}
+
+menu a {
+    text-decoration: none;
+    color: #9933ff;
+    font-weight: bold;
+}
+
+menu a:hover {
+    text-decoration: underline;
+}
+
+menu li {
+    list-style: none;
+}
+
+.MenuPrincipal > li {
+    display: inline-block;
+    padding: 5px;
+}
+
+.MenuFilho {
+    position: fixed;
+    background-color: #9900cc;
+    display: none;
+}
+.MenuFilho > li{
+    padding: 5px;
+}
+
+.MenuPrincipal > li:hover .MenuFilho {
+    display: block;
+}

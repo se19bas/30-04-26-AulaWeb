@@ -1,0 +1,123 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 12 mar 2026, 21:07:02
+    Author     : USER
+*/
+@font-face {
+    
+    font-family: "Minha Fonte";
+    src: url("../fonts/BitcountInk-VariableFont_CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght.ttf");
+    
+}
+
+.minha_fonte {
+    
+    font-family: "Minha Fonte";
+    
+}
+
+*{
+    font-family: arial;
+}
+
+body {
+    
+    background-image: url('../img/791996.png');
+    background-size: cover; /* A imagem cobre todo o fundo */
+    background-repeat: no-repeat; /* Evita que a imagem se repita */
+    background-position: center; /* Centraliza a imagem */
+    background-attachment: fixed;
+    border: 5px solid #9900ff
+}
+
+li {
+    color: #663399;
+    font-size: 20px;
+    font-family: cursive;
+}
+
+table {
+    
+    border: 1px solid #9933ff;
+    border-collapse: collapse;
+}
+
+th {
+    border: 10px solid #6666ff;
+    font-family: cursive;
+    
+}
+td {
+    border: 2px solid #ff0000;
+    font-family:  cursive;
+    padding: 10px;
+   
+}
+
+#elemento {
+    
+    color: red;
+    font-weight: bold;
+    
+}
+
+.classe1 {
+    background: yellow;
+    font-family: Impact, Haetensschwellerm;
+    font-size: 1.5em;
+}
+p.classe1{
+    text-align: right;
+    font-family: cursive;
+}
+div.classe1 p {
+    border: 2px dashed brown;
+}
+div.classe1 > button {
+    background-color: pink;
+}
+
+.classe2 {
+    
+    font-weight: bold;
+    color: #ffffff;
+    
+    
+}
+table {
+    
+    color: white;
+    background-color: #ccffcc
+    
+}
+th {
+    color: red;
+    background-color:  #ccccff
+    
+}
+.diferente {
+    
+    background-color: white;
+    
+}
+
+.bitcount-ink-meu {
+    font-family: "Bitcount Ink", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0,
+        "CRSV" 0.5,
+        "ELSH" 0,
+        "ELXP" 0,
+        "SZP1" 0,
+        "SZP2" 0,
+        "XPN1" 0,
+        "XPN2" 0,
+        "YPN1" 0,
+        "YPN2" 0;
+}

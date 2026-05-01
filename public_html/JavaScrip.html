@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Exemplo de JavaScript</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="js/javaSc.js"></script>
+        <style>
+            .classe1{
+                background-color: yellow;
+                font-size: 1.5em;
+            }
+            .classe2{
+                font-family: verdana, Geneva, Tahoma, sans-serif;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <script>
+            
+    x = 5;
+    var y = 3;
+    vBooleano = false;
+    vObject = {"nome": "marcos", "salario": 1000};
+    vetElementos = [12,"sa",false, 1.2, {"cidade": "blumenau", "capital":false}];
+
+    vData= new Date();
+    const cInformacao = 100;
+
+    a = x+y;
+    b = x -y;
+    c = x * y;
+    d = x / y;
+    e = x**y;
+
+    x++;
+    y--;
+
+    x += y;
+
+    if (x> y) {
+        console.log(x + " é maior que "+y);
+    }
+    if (x < y) {
+        console.log(x + " é menor que "+y);
+
+    }else {
+        console.log(x+ " é maior que "+y);
+    }
+
+    // outros operadores >= <=
+
+    if (x == y) {
+        console.log(x+ " é igual a "+y);
+    } else {
+        console.log(x+" n é igual a "+y);
+    }
+
+    if (x === y) {
+        console.log(x+" é igual a "+y);
+    } else {
+        console.log(x+" n é 100% igual a "+y);
+    }
+
+    if (x != y) {
+        console.log(x+" é diferente "+y);
+    }else {
+        console.log(x+" tem valor igual "+y);
+    }
+
+    if (x !== y) {
+        console.log(x+" tem uma diferenca de tipo para "+y);
+    }
+    
+    if ((x == y) && (x > 10)) {
+   console.log(" x é igual a y e x pe maior quer 10 ");
+} else {
+    console.log("x é diferente de y e ou menor que 10");
+}
+    if((x==y) || (x>10)){
+        console.log("uma das condicoes foi aceita");
+    }
+    /*
+     * && - AND logico
+     * || - OR logico
+     * ! - NOT logico
+     */
+        
+    switch(x){
+        case 1:
+        console.log("x é igual a  1");
+        break;
+        case 2:
+        console.log("x é igual a 2");
+        break;
+        case 3:
+        console.log("x é igual a 3");
+        break;
+        case 5:
+            console.log("x é igual a 5");
+            break;
+    }
+    
+    //Lacos de repeticao
+    vNome = "Marcos";
+    
+    for (i = 0; i < vNome.length; i++) {
+        console.log(vNome[i]);   
+    }
+    console.log("\n");
+    i = 0;
+    while (i<vNome.length) {
+        console.log(vNome[i]);
+        i++;
+    }
+    console.log("\n");
+    
+    i=0;
+    do{
+        console.log(vNome[i]);
+        i++;
+    }while(i<vNome.length)
+    
+    
+    function fMinaFuncao (){
+        console.log("Chamei minha funcao1");
+    }
+    
+    fMinaFuncao();
+    fMinhaFuncao2('executa minha funcao2');
+    console.log(fDuplica(20));
+    
+    //vBotao = document.getElementById('botao');
+    //vBotao.addEventListener('click',() => fMinaFuncao());
+    
+    
+        </script>
+        <main>
+        
+            <section>
+                <button onclick="fMinaFuncao()">
+                    Clique Aqui
+                </button>
+                <button id="botao">
+                    Clique Aqui Também
+                </button>
+            </section>
+            
+            <section>
+                <div id="mensagem"></div>
+                 <p>
+                    <button onclick="escreveMensagem()">
+                     Escreve Mensagem
+                    </button>
+                     <button onclick="altEstilo()">
+                     borda
+                    </button>
+                     <button onclick="altEstilo2()">
+                     centrar
+                    </button>
+                     
+                     <button onclick="document.getElementById('mensagem').style.textAlign = 'left'">
+                     esquerda
+                    </button>
+                     
+                     <button onclick="document.getElementById('mensagem').style.textAlign = 'right'">
+                     direita
+                    </button>
+                     
+                     <button onclick="classe1()">Classe 1</button>
+                     <button onclick="classe2()">Classe 2</button>
+                     <button onclick="document.getElementById('mensagem').classList.remove('classe1')">Remove Classe 2</button>
+                     
+                     <button onclick="document.getElementById('mensagem').classList.toggle('classe1')">Toggle classe1</button>
+                
+                     <button onclick="salvalocal()">SalvaLocal</button>
+                     <button onclick="salvaSession()">SalvaSessao</button>
+                     <button onclick="alert(localStorage.getItem('username'))">Recupera LocalStorage</button>
+                     <button onclick="localStorage.removeItem('username')">Remover LocalStorage</button>
+                 </p>
+            </section>
+            <br>
+            <section>
+                <h4>Lista de Tarefa</h4>
+                <div>
+                    <input type="text" id="itemlista">
+                    <button onclick="salvaitem()">Salva Tarefa</button>
+                    <button onclick="salvainicio()">Salva Tarefa No Inicio</button>
+                    <button onclick="removeTarefa()">Remove Última Tarefa</button>
+                </div>
+                <div>
+                    <ul id="lista">
+                    </ul>
+
+                </div>
+            </section>
+            
+        </main>
+    </body>
+    <script>
+        
+        function removeTarefa(){
+            var vLista = document.getElementById('lista');
+            vLista.removeChild(vLista.lastChild);
+        }
+        
+        function salvainicio(){
+            var vLista = document.getElementById('lista');
+            var vItem = document.getElementById('itemlista');
+            var vItemLista = document.createElement('li');
+            vItemLista.innerHTML = vItem.value;
+            vLista.insertBefore(vItemLista,vLista.firstChild);
+        }
+        
+        function salvaitem(){
+            var vLista = document.getElementById('lista');
+            var vItem = document.getElementById('itemlista');
+            var vItemLista = document.createElement('li');
+            vItemLista.innerHTML = vItem.value;
+            vLista.appendChild(vItemLista);
+        }
+                        
+        function salvalocal(){
+            localStorage.setItem('username','mcardoso');
+        }
+        function salvaSession(){
+            sessionStorage.setItem('nome','Marcos');
+        }
+        
+        function escreveMensagem(){
+            var vMensagem = document.getElementById('mensagem');
+            vMensagem.innerHTML = "Texto na Id mensagem";
+        }
+        function altEstilo(){
+            var vElement = document.getElementById('mensagem');
+            vElement.style.border = '1px solid black';
+        }
+        function altEstilo2(){
+            var vElement = document.getElementById('mensagem').style.textAlign = 'center';
+        }
+        function classe1(){
+            var vElemento = document.getElementById('mensagem');
+            vElemento.classList.add('classe1');
+        }
+        function classe2(){
+            var vElemento = document.getElementById('mensagem');
+            vElemento.classList.add('classe2');
+        }
+        
+    
+    vBotao = document.getElementById('botao');
+    //vBotao.addEventListener('click',() => fMinaFuncao());
+    vBotao.addEventListener('click',fMinaFuncao);
+    </script>
+</html>

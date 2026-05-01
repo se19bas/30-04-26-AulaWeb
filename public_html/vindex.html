@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>pagina2</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <style>
+            input {
+                background-color: yellow;
+            }
+            input[type = "text"]{
+                
+                border: 0px solid transparent;
+                border-bottom: 1px solid gray;
+                
+            }
+            input[type="number"]:focus{
+                outline: none;
+                background-color: lightskyblue;
+                border:  1px dashed gray;
+            }
+            
+            
+            @font-face {
+
+                font-family: "Minha Fonte";
+                src: url("../fonts/BitcountInk-VariableFont_CRSV,ELSH,ELXP,SZP1,SZP2,XPN1,XPN2,YPN1,YPN2,slnt,wght.ttf");
+
+            }
+
+            .minha_fonte {
+
+                font-family: "Minha Fonte";
+
+            }
+            
+            
+        </style>
+        
+    </head>
+    <body>
+        <h3>pagina2</h3>
+        <h3 class='minha_fonte'>Titulo Nuevo</h3>
+        <a href="index.html"> AAAAA </a>
+        EspaceEspaceEspaceEspaceEspaceEspace
+        <a href="index.html#link_google"> AAAAA(goglelink </a><br>
+        <a href="newPage.html">PaginaNew</a>
+        <form action="#" method="get">
+        <div>
+            <label for="davy">login: </label>
+            <input type="text" id="davy" name="davy" autofocus maxlength="12" required><br>
+            <input type="password" id="jones" name="jone" placeholder="senha" required><br>
+        </div>
+            <div>
+                <label for="idade">idade: </label>
+                <input type="number" name="idade" id="idade" min="0" max="100"><br>
+                <input type="text" id="endereco" name="endereco" placeholder="ecreva endereco" size="50"><br>
+                <input type="text" id="valor1" name="valor1" value="valor1" readonly>
+                <input type="text" id="valor2" name="valor2" value="valor2" disabled><br>
+                <input type="hidden" id="esconde" name="esconde" value="esconde">
+                <label for="id">data:</label>
+                <input type="date" id="date" name="date">
+                <input type="time" id="tempo" name="tempo">
+                <br>
+                <input type="datetime-local" id="datatempo" name="datatempo">
+                <br>
+                
+                <input type="week" id="semana" name="semana">
+                <input type="month" id="mes" name="mes">
+                
+                
+                <br>
+                <label for="caixa">caixa checar</label>
+                <input type="checkbox" id="caixa" name="caixa" value="caixado">
+                <br>
+                <label for="cidade1">Blumenau</label>
+                <input type="radio" name="cidade" id="cidade1" value="BNU">
+                <label for="cidade2">Gaspar</label>
+                <input type="radio" name="cidade" id="cidade2" value="GSP">
+                <label for="cidade3">Indaial</label>
+                <input type="radio" name="cidade" id="cidade3" value="IDl">
+                
+                <br>
+                
+                <label for="estado">Estado: </label>
+                <select name="estado" id="estado">
+                    <option value="PR">Parana</option>
+                    <option value="SC" selected>Santa Catarina</option>
+                    <option value="RS">Rio Grande do SUl</option>
+                </select>
+                <br>
+                
+            </div>
+            <div>
+                
+                
+                <input type="text" id="cpf_al" name="cpf" placeholder="CPF" pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" title="Digite o CPF no formato certo">
+                <br>
+                <input type="text" id="num" name="num" placeholder="Telefone" maxlength="15" pattern="\{\d{2}\s\d[5]\{}}">
+                <br>
+                <input type="text" name="name" placeholder="cod do produto" pattern="[a-zA-Z]{3}\d{4}">
+                
+                <input type="button" name="cli" onclick="alert('clicou')">
+                <br>
+                <input type="color" value="#ffffff" name="cor" id="cor">
+                <br>
+                <input type="range" name="rang" id="rang" min="1" max="500" >
+                <br>
+                
+                <input type="email" placeholder="email" name="name"> <br>
+                
+                <input type="url" placeholder="url" name="name">
+                
+            </div>
+            
+            <p>
+                <label for="arq">Arquivo</label>
+                <input type="file" name="arq" id="arq">
+            </p>
+            
+        <div>
+            <input type="submit" value="enviar">
+            <input type="reset" value="limpa">
+        </div>
+        </form>
+    </body>
+</html>
